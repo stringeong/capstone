@@ -1,0 +1,12 @@
+{
+  "server_url": "http://host.docker.internal:8000",
+  "device_id": 1,
+  "device_name": "123",
+  "api_key": "6700b1f0159898b0a0e6b679bfee90d2b324571b9a772173",
+  "allowed_folders": [
+    "C:\\Users\\cobia\\Documents\\GitHub\\capstone\\data"
+  ],
+  "ollama_url": "http://host.docker.internal:11434",
+  "default_model": "qwen3:4b",
+  "poll_interval_sec": 3
+}
